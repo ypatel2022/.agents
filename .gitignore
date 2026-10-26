@@ -1,0 +1,46 @@
+# macOS and Windows metadata
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100/
+.Trashes/
+Thumbs.db
+Desktop.ini
+
+# Editor state and temporary files
+.idea/
+.vscode/
+*~
+*.swp
+*.swo
+*.tmp
+*.temp
+*.log
+
+# Dependencies, environments, and caches
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment settings
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# LaTeX build artifacts (keep source templates and bundled PDFs)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.toc
+*.out

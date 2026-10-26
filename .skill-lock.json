@@ -1,0 +1,43 @@
+{
+  "version": 3,
+  "skills": {
+    "ml-paper-writing": {
+      "source": "KalarisLabs/research-agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/KalarisLabs/research-agent-skills.git",
+      "skillPath": "skills/ml-paper-writing/SKILL.md",
+      "skillFolderHash": "0356f2fc00d6bc8caff326b58faece7aa6974361",
+      "pluginName": "research-writing",
+      "installedAt": "2026-10-18T04:18:12.230Z",
+      "updatedAt": "2026-10-18T04:22:03.119Z"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "installedAt": "2026-10-18T04:18:28.218Z",
+      "updatedAt": "2026-10-18T04:18:28.218Z"
+    }
+  },
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "cline",
+    "codex",
+    "cursor",
+    "droid",
+    "gemini-cli",
+    "github-copilot",
+    "kilo",
+    "kimi-code-cli",
+    "opencode",
+    "pi",
+    "warp",
+    "zed",
+    "claude-code"
+  ]
+}
