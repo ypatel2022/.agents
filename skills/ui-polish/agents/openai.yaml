@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Polish"
+  short_description: "Refine existing UI before shipping"
+  default_prompt: "Use $ui-polish to refine this interface while preserving its visual identity and behavior."
