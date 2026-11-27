@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "repository": "addyosmani/agent-skills",
+  "repository_url": "https://github.com/addyosmani/agent-skills",
+  "ref": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+  "path": "skills/browser-testing-with-devtools",
+  "retrieved_at": "2026-11-27T03:45:13.812958+00:00",
+  "license": {
+    "spdx": "MIT",
+    "source_path": "LICENSE",
+    "source_url": "https://github.com/addyosmani/agent-skills/blob/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/LICENSE",
+    "local_path": "LICENSE"
+  },
+  "source_files": [
+    {
+      "local_path": "SKILL.md",
+      "source_path": "skills/browser-testing-with-devtools/SKILL.md",
+      "source_url": "https://raw.githubusercontent.com/addyosmani/agent-skills/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/skills/browser-testing-with-devtools/SKILL.md",
+      "git_blob_sha1": "ca0044e859e5637c33250dbba1fc1a24540b7ad3",
+      "sha256": "e28dd45416e6df93f0db6fffeb3aa2477a0e48a22f8e05fd5bb1892484115bb6",
+      "installed_sha256_at_import": "e28dd45416e6df93f0db6fffeb3aa2477a0e48a22f8e05fd5bb1892484115bb6",
+      "installed_sha256": "38a4bf6f27964d9f646db90ff2cc220cc1410c570b152c2570756bbabac28ed2"
+    },
+    {
+      "local_path": "LICENSE",
+      "source_path": "LICENSE",
+      "source_url": "https://raw.githubusercontent.com/addyosmani/agent-skills/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/LICENSE",
+      "git_blob_sha1": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
+      "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+      "installed_sha256_at_import": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+      "installed_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7"
+    }
+  ],
+  "local_modifications": [
+    {
+      "file": "SKILL.md",
+      "reason": "Apply user-requested function-first engineering priorities before conflicting upstream defaults.",
+      "insertion": {
+        "location": "After YAML frontmatter and before the upstream body",
+        "text": "Apply [local engineering priorities](../frontend-ui-engineering/references/engineering-priorities.md) before the upstream guidance below. This user guidance governs conflicting upstream defaults, including aesthetic examples, arbitrary line-count splitting, and unnecessary installation suggestions.\n\n"
+      }
+    }
+  ],
+  "local_references": [
+    {
+      "path": "../frontend-ui-engineering/references/engineering-priorities.md",
+      "sha256": "c9322374bcc453515b68b4784bbeb46075ff4b44799e5f273c0d6da295424631",
+      "origin": "User-requested local engineering guidance shared by the installed frontend skills"
+    }
+  ],
+  "local_updated_at": "2026-11-27T04:01:40.856614+00:00"
+}

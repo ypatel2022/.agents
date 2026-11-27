@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "upstream": {
+    "repo": "anthropics/skills",
+    "ref": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+    "path": "skills/webapp-testing"
+  },
+  "files": {
+    "LICENSE.txt": {
+      "path": "skills/webapp-testing/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/anthropics/skills/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/webapp-testing/LICENSE.txt",
+      "git_blob_sha1": "4f881c52d1f72f4cfb720e339e2d35c3058d01a9",
+      "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
+      "mode": "100644"
+    },
+    "SKILL.md": {
+      "path": "skills/webapp-testing/SKILL.md",
+      "url": "https://raw.githubusercontent.com/anthropics/skills/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/webapp-testing/SKILL.md",
+      "git_blob_sha1": "4726215301db64a0cc4d41fc3219c61f37a30f4a",
+      "sha256": "51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2",
+      "mode": "100644",
+      "installed_sha256": "9a1cee7fd35b5e0c3508dd5f2c4508166419bd799503177a582d02267a3862c2"
+    },
+    "examples/console_logging.py": {
+      "path": "skills/webapp-testing/examples/console_logging.py",
+      "url": "https://raw.githubusercontent.com/anthropics/skills/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/webapp-testing/examples/console_logging.py",
+      "git_blob_sha1": "9329b5e232ed53d944bfe95e750070117d31b9ab",
+      "sha256": "ea46877289acb82da7e7ce59d0bc37c8977cd57e2a006d0c88d7a1c625bf95da",
+      "mode": "100644"
+    },
+    "examples/element_discovery.py": {
+      "path": "skills/webapp-testing/examples/element_discovery.py",
+      "url": "https://raw.githubusercontent.com/anthropics/skills/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/webapp-testing/examples/element_discovery.py",
+      "git_blob_sha1": "917ba72f52421a1b324f93ae8e38af72010a87b9",
+      "sha256": "d63c89604a22f8845d724e95dda45db49b1bf57c25ce0a83afbb7b8da3d402f0",
+      "mode": "100644"
+    },
+    "examples/static_html_automation.py": {
+      "path": "skills/webapp-testing/examples/static_html_automation.py",
+      "url": "https://raw.githubusercontent.com/anthropics/skills/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/webapp-testing/examples/static_html_automation.py",
+      "git_blob_sha1": "90bbedcc08cdb345c74fb938ebad02c0baf56603",
+      "sha256": "9d533aafb875ee3ab8b8ebf8f5b9003ac8d999da3d09b285cce252e623140064",
+      "mode": "100644"
+    },
+    "scripts/with_server.py": {
+      "path": "skills/webapp-testing/scripts/with_server.py",
+      "url": "https://raw.githubusercontent.com/anthropics/skills/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/webapp-testing/scripts/with_server.py",
+      "git_blob_sha1": "431f2eba16b268b7f3e2ae4daae9db41c0289b6d",
+      "sha256": "b0dcf4918935b795f4eda9821579b9902119235ff4447f687a30286e7d0925fd",
+      "mode": "100755"
+    }
+  },
+  "local_additions": [
+    "UPSTREAM.json",
+    "requirements.txt"
+  ],
+  "local_modifications": [
+    {
+      "path": "SKILL.md",
+      "description": "Apply shared function-first priorities, describe the isolated pinned Python runtime, and prefer observable UI readiness over unconditional idle/sleep waits."
+    }
+  ],
+  "local_files": {
+    "requirements.txt": {
+      "sha256": "f80e8471ad2dcf39cddc4fba6af2606e2547e355d9a4c8bbc3428586ef018ea0"
+    }
+  },
+  "shared_reference": {
+    "path": "../frontend-ui-engineering/references/engineering-priorities.md",
+    "sha256": "c9322374bcc453515b68b4784bbeb46075ff4b44799e5f273c0d6da295424631"
+  }
+}

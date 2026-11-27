@@ -1,0 +1,65 @@
+{
+  "bundled_reference": {
+    "path": "command.md",
+    "ref": "434b7f91364665f2f733b310ec54809bf8f37937",
+    "repo": "vercel-labs/web-interface-guidelines",
+    "sha256": "d246b026f4f29b5823a9cc857f9edf3d2507002e055e32040cadeaf3b38e0234"
+  },
+  "files": {
+    "LICENSE": {
+      "bytes": 1068,
+      "git_blob_sha1": "b3575a3c1358eac4b9ee36a4c851872d81417760",
+      "path": "LICENSE",
+      "ref": "434b7f91364665f2f733b310ec54809bf8f37937",
+      "repo": "vercel-labs/web-interface-guidelines",
+      "sha256": "6cd1609c9c12233507cdd2ce0d32e9a721e3c27494951be06b90090deeeb7af2",
+      "url": "https://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/434b7f91364665f2f733b310ec54809bf8f37937/LICENSE"
+    },
+    "SKILL.md": {
+      "bytes": 2077,
+      "git_blob_sha1": "6e67f6e080d104973fe89a7903464c74d980edca",
+      "installed_bytes": 2378,
+      "installed_sha256": "e7ae95b9970c6729e397ace5f23bc725f6d00fe67732202a4f12406069d630f9",
+      "path": "skills/web-design-guidelines/SKILL.md",
+      "ref": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "repo": "vercel-labs/agent-skills",
+      "sha256": "360b1240acfffa95e76373db9f837a1f28aba8f6d4c361e3d588be0eaefaa070",
+      "url": "https://raw.githubusercontent.com/vercel-labs/agent-skills/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/web-design-guidelines/SKILL.md"
+    },
+    "references/command.md": {
+      "bytes": 8055,
+      "git_blob_sha1": "3eb3a212b7b89493922ea418489d4c6f67ae8bd5",
+      "path": "skills/web-design-guidelines/references/command.md",
+      "ref": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "repo": "vercel-labs/agent-skills",
+      "sha256": "d246b026f4f29b5823a9cc857f9edf3d2507002e055e32040cadeaf3b38e0234",
+      "url": "https://raw.githubusercontent.com/vercel-labs/agent-skills/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/web-design-guidelines/references/command.md"
+    }
+  },
+  "hash_note": "sha256 and git_blob_sha1 identify original upstream bytes; installed_sha256 identifies locally adapted files where present.",
+  "installed_name": "web-design-guidelines",
+  "license": {
+    "source": "https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/LICENSE",
+    "spdx": "MIT"
+  },
+  "local_additions": [
+    "UPSTREAM.json"
+  ],
+  "local_modifications": [
+    {
+      "description": "Apply shared user-requested function-first priorities before upstream guidance.",
+      "path": "SKILL.md"
+    }
+  ],
+  "schema_version": 1,
+  "shared_reference": {
+    "path": "../frontend-ui-engineering/references/engineering-priorities.md",
+    "sha256": "c9322374bcc453515b68b4784bbeb46075ff4b44799e5f273c0d6da295424631"
+  },
+  "upstream": {
+    "path": "skills/web-design-guidelines",
+    "ref": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+    "repo": "vercel-labs/agent-skills",
+    "url": "https://github.com/vercel-labs/agent-skills/tree/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/web-design-guidelines"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "files": {
+    "LICENSE": {
+      "bytes": 1079,
+      "git_blob_sha1": "5948ee9bd0de5064423688a2967ab3111c2658ed",
+      "path": "license.md",
+      "ref": "0173455ce60633b2c91e164cf9cbf934a2ab5a77",
+      "repo": "vercel/next.js",
+      "sha256": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224",
+      "url": "https://raw.githubusercontent.com/vercel/next.js/0173455ce60633b2c91e164cf9cbf934a2ab5a77/license.md"
+    },
+    "SKILL.md": {
+      "bytes": 9894,
+      "git_blob_sha1": "2e80f755e3538d2b9b4ac1d0b5f56ca6c147fc66",
+      "installed_bytes": 10661,
+      "installed_sha256": "4af16cee822cdeff4431a1a1c91d2534dd0df6e2b02dc997c9e6328c7ac09140",
+      "path": "skills/next-dev-loop/SKILL.md",
+      "ref": "0173455ce60633b2c91e164cf9cbf934a2ab5a77",
+      "repo": "vercel/next.js",
+      "sha256": "a052e353b9173c55ba63d0c08eeafea06033e65bb0d959d4eb275594093951bd",
+      "url": "https://raw.githubusercontent.com/vercel/next.js/0173455ce60633b2c91e164cf9cbf934a2ab5a77/skills/next-dev-loop/SKILL.md"
+    }
+  },
+  "hash_note": "sha256 and git_blob_sha1 identify original upstream bytes; installed_sha256 identifies locally adapted files where present.",
+  "installed_name": "next-dev-loop",
+  "license": {
+    "source": "https://github.com/vercel/next.js/blob/0173455ce60633b2c91e164cf9cbf934a2ab5a77/license.md",
+    "spdx": "MIT"
+  },
+  "local_additions": [
+    "UPSTREAM.json"
+  ],
+  "local_modifications": [
+    {
+      "description": "Apply shared user-requested function-first priorities before upstream guidance. Narrow selection to compatible Next.js projects without prescribing framework upgrades.",
+      "path": "SKILL.md"
+    }
+  ],
+  "schema_version": 1,
+  "shared_reference": {
+    "path": "../frontend-ui-engineering/references/engineering-priorities.md",
+    "sha256": "c9322374bcc453515b68b4784bbeb46075ff4b44799e5f273c0d6da295424631"
+  },
+  "upstream": {
+    "path": "skills/next-dev-loop",
+    "ref": "0173455ce60633b2c91e164cf9cbf934a2ab5a77",
+    "repo": "vercel/next.js",
+    "url": "https://github.com/vercel/next.js/tree/0173455ce60633b2c91e164cf9cbf934a2ab5a77/skills/next-dev-loop"
+  }
+}

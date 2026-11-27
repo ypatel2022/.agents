@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "repository": "addyosmani/agent-skills",
+  "repository_url": "https://github.com/addyosmani/agent-skills",
+  "ref": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+  "path": "skills/frontend-ui-engineering",
+  "retrieved_at": "2026-11-27T03:45:13.809687+00:00",
+  "license": {
+    "spdx": "MIT",
+    "source_path": "LICENSE",
+    "source_url": "https://github.com/addyosmani/agent-skills/blob/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/LICENSE",
+    "local_path": "LICENSE"
+  },
+  "source_files": [
+    {
+      "local_path": "SKILL.md",
+      "source_path": "skills/frontend-ui-engineering/SKILL.md",
+      "source_url": "https://raw.githubusercontent.com/addyosmani/agent-skills/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/skills/frontend-ui-engineering/SKILL.md",
+      "git_blob_sha1": "cdb6a19a02b75761dc535a16b3b741fb4bd2d1fb",
+      "sha256": "f433fd2f53ed5310855e6c4135a0ba073818f2266e92f64b4ad561da046ff21a",
+      "installed_sha256_at_import": "f433fd2f53ed5310855e6c4135a0ba073818f2266e92f64b4ad561da046ff21a",
+      "installed_sha256": "e2b00b2f6ddc84891cebacd9ed6495aff24f5aeab529ac97f5c7cbe3749afb16"
+    },
+    {
+      "local_path": "references/shared/accessibility-checklist.md",
+      "source_path": "skills/frontend-ui-engineering/references/shared/accessibility-checklist.md",
+      "source_url": "https://raw.githubusercontent.com/addyosmani/agent-skills/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/skills/frontend-ui-engineering/references/shared/accessibility-checklist.md",
+      "git_blob_sha1": "48f15da2526662bf14c3f0703c2920b5b0e40ce5",
+      "sha256": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
+      "installed_sha256_at_import": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743",
+      "installed_sha256": "290870b5d6b00d4e359c28c0fb98ea5ac625cd651bde3cbe276d61a39e69d743"
+    },
+    {
+      "local_path": "LICENSE",
+      "source_path": "LICENSE",
+      "source_url": "https://raw.githubusercontent.com/addyosmani/agent-skills/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/LICENSE",
+      "git_blob_sha1": "d67778ada6b9cda6227e9130da182c13e73c8b2e",
+      "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+      "installed_sha256_at_import": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+      "installed_sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7"
+    }
+  ],
+  "local_modifications": [
+    {
+      "file": "SKILL.md",
+      "reason": "Apply user-requested function-first engineering priorities before conflicting upstream defaults.",
+      "insertion": {
+        "location": "After YAML frontmatter and before the upstream body",
+        "text": "Apply [local engineering priorities](references/engineering-priorities.md) before the upstream guidance below. This user guidance governs conflicting upstream defaults, including aesthetic examples, arbitrary line-count splitting, and unnecessary installation suggestions.\n\n"
+      }
+    },
+    {
+      "file": "references/engineering-priorities.md",
+      "operation": "add",
+      "reason": "Centralize the user-requested function-first priorities and task authorization scope."
+    }
+  ],
+  "local_references": [
+    {
+      "path": "references/engineering-priorities.md",
+      "sha256": "c9322374bcc453515b68b4784bbeb46075ff4b44799e5f273c0d6da295424631",
+      "origin": "User-requested local engineering guidance shared by the installed frontend skills"
+    }
+  ],
+  "local_files": [
+    {
+      "local_path": "references/engineering-priorities.md",
+      "sha256": "c9322374bcc453515b68b4784bbeb46075ff4b44799e5f273c0d6da295424631",
+      "origin": "User-requested local engineering priorities; not an upstream source file"
+    }
+  ],
+  "local_updated_at": "2026-11-27T04:01:40.855786+00:00"
+}
