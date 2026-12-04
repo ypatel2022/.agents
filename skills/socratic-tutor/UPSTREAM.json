@@ -1,0 +1,38 @@
+{
+  "files": {
+    "LICENSE.md": {
+      "bytes": 1120,
+      "git_blob_sha1": "cb7afe58fa6a98b61f7a572e3318b98c28f91955",
+      "path": "LICENSE.md",
+      "ref": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
+      "repo": "janestreet/agent_skills",
+      "sha256": "92cd3e89e1331afd684eef3d4e98c3e53259f572cc57667b63da223f61ecbc84",
+      "url": "https://raw.githubusercontent.com/janestreet/agent_skills/45a7e47ad18b692e0df94df5619bc38b482f3d51/LICENSE.md"
+    },
+    "SKILL.md": {
+      "bytes": 5243,
+      "git_blob_sha1": "93bb7befeb73c41b4354175f9ef765547d4f3506",
+      "path": "socratic-tutor/SKILL.md",
+      "ref": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
+      "repo": "janestreet/agent_skills",
+      "sha256": "9190b68440ad99be4d865c63b87939f23a362efac0776c5a67c93d1498bb5e37",
+      "url": "https://raw.githubusercontent.com/janestreet/agent_skills/45a7e47ad18b692e0df94df5619bc38b482f3d51/socratic-tutor/SKILL.md"
+    }
+  },
+  "installed_name": "socratic-tutor",
+  "license": {
+    "source": "https://github.com/janestreet/agent_skills/blob/45a7e47ad18b692e0df94df5619bc38b482f3d51/LICENSE.md",
+    "spdx": "MIT"
+  },
+  "local_additions": [
+    "UPSTREAM.json"
+  ],
+  "local_modifications": [],
+  "schema_version": 1,
+  "upstream": {
+    "path": "socratic-tutor",
+    "ref": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
+    "repo": "janestreet/agent_skills",
+    "url": "https://github.com/janestreet/agent_skills/tree/45a7e47ad18b692e0df94df5619bc38b482f3d51/socratic-tutor"
+  }
+}
